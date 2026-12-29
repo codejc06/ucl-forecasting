@@ -1,0 +1,78 @@
+# Curated club aliases: one row per spelling. The first row of each team_id is its display name.
+# Only spellings that normalisation can't join on its own need to be here.
+# note: "seen" = spelling appears in that source; "guess" = expected but not yet seen in real data.
+team_id,country,alias,note
+benfica,POR,Sport Lisboa e Benfica,seen openfootball 2023-
+benfica,POR,SL Benfica,seen openfootball 2011-2022
+benfica,POR,Benfica,common short name
+sporting-cp,POR,Sporting Clube de Portugal,seen openfootball 2023-
+sporting-cp,POR,Sporting CP,seen openfootball 2011-2022
+braga,POR,Sporting Clube de Braga,seen openfootball
+braga,POR,Sporting Braga,seen openfootball
+braga,POR,SC Braga,guess
+psv,NED,PSV,seen openfootball 2023-
+psv,NED,PSV Eindhoven,seen openfootball 2011-2022
+inter,ITA,FC Internazionale Milano,seen openfootball 2023-
+inter,ITA,Inter,seen openfootball 2011-2022
+inter,ITA,Inter Milan,common short name
+lazio,ITA,SS Lazio,seen openfootball
+lazio,ITA,Lazio Roma,seen openfootball
+olympiakos,GRE,PAE Olympiakos SFP,seen openfootball 2023-
+olympiakos,GRE,Olympiakos Piraeus,seen openfootball 2011-2022
+olympiakos,GRE,Olympiacos FC,guess
+feyenoord,NED,Feyenoord Rotterdam,seen openfootball
+feyenoord,NED,Feyenoord,seen openfootball
+salzburg,AUT,FC Red Bull Salzburg,seen openfootball
+salzburg,AUT,RB Salzburg,seen openfootball
+qarabag,AZE,Qarabağ Ağdam FK,seen openfootball 2025-
+qarabag,AZE,Qarabağ FK,seen openfootball
+monchengladbach,GER,Borussia Mönchengladbach,seen football.json
+monchengladbach,GER,Bor. Mönchengladbach,seen openfootball
+real-sociedad,ESP,Real Sociedad de Fútbol,seen openfootball 2023-
+real-sociedad,ESP,Real Sociedad,seen openfootball
+hoffenheim,GER,TSG 1899 Hoffenheim,guess
+hoffenheim,GER,1899 Hoffenheim,seen openfootball
+dynamo-kyiv,UKR,FC Dynamo Kyiv,guess
+dynamo-kyiv,UKR,Dinamo Kiev,seen openfootball
+zenit,RUS,FK Zenit Sankt-Peterburg,guess
+zenit,RUS,Zenit St. Petersburg,seen openfootball
+steaua-fcsb,ROU,FCSB,guess
+steaua-fcsb,ROU,FC Steaua Bucureşti,seen openfootball
+apoel,CYP,APOEL FC,guess
+apoel,CYP,APOEL Nikosia,seen openfootball
+aek-athens,GRE,AEK Athens FC,guess
+aek-athens,GRE,AEK Athen,seen openfootball
+besiktas,TUR,Beşiktaş JK,guess
+besiktas,TUR,Beşiktaş,seen openfootball
+pafos,CYP,Paphos FC,seen openfootball
+pafos,CYP,Pafos FC,guess
+athletic-bilbao,ESP,Athletic Club,seen openfootball
+athletic-bilbao,ESP,Athletic Bilbao,common short name
+atletico-madrid,ESP,Club Atlético de Madrid,seen openfootball 2023-
+atletico-madrid,ESP,Atlético Madrid,seen openfootball 2011-2022
+atletico-madrid,ESP,Atleti,common short name
+union-sg,BEL,Royale Union Saint-Gilloise,seen openfootball
+union-sg,BEL,Union Saint-Gilloise,guess
+lens,FRA,Racing Club de Lens,seen openfootball
+lens,FRA,RC Lens,guess
+brest,FRA,Stade Brestois 29,seen openfootball
+psg,FRA,Paris Saint-Germain FC,seen openfootball 2023-
+psg,FRA,Paris Saint-Germain,seen openfootball
+psg,FRA,PSG,common short name
+marseille,FRA,Olympique de Marseille,seen openfootball
+marseille,FRA,Olympique Marseille,seen openfootball
+lyon,FRA,Olympique Lyonnais,seen openfootball
+crvena-zvezda,SRB,FK Crvena Zvezda,seen openfootball
+crvena-zvezda,SRB,Red Star Belgrade,common short name
+ludogorets,BUL,PFC Ludogorets Razgrad,seen openfootball
+ludogorets,BUL,PFK Ludogorets 1945 Razgrad,guess
+paris-fc,FRA,Paris FC,seen football.json; keeps it apart from PSG in prefix matching
+alaves,ESP,Deportivo Alavés,seen football.json
+alaves,ESP,CD Alavés,seen football.json
+estac-troyes,FRA,ESTAC Troyes,seen openfootball 2020-
+estac-troyes,FRA,ES Troyes AC,seen openfootball 2026-27
+vitoria-guimaraes,POR,Vitória Guimarães,seen football.json
+vitoria-guimaraes,POR,Vitória SC,seen football-data.org 2026-27
+vitoria-setubal,POR,Vitória Setúbal,seen football.json
+cambuur,NED,SC Cambuur,seen football.json
+cambuur,NED,SC Cambuur-Leeuwarden,seen football-data.org 2026-27

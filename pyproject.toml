@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucl-forecaster"
+version = "2.0.0"
+description = "Who wins the 2026/27 Champions League, and how sure are we?"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "pyyaml>=6",
+    "pandera>=0.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.11", "types-requests", "types-PyYAML"]
+
+[project.scripts]
+ucl-data = "ucl_forecaster.pipeline:main"
+ucl-backtest = "ucl_forecaster.evaluate:main"
+ucl-simulate = "ucl_forecaster.simulation:main"
+ucl-seasons = "ucl_forecaster.seasons:main"
+ucl-export = "ucl_forecaster.export:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ucl_forecaster = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+files = ["src"]
+python_version = "3.12"
+check_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = ["pandas.*", "pandera.*", "scipy.*"]
+ignore_missing_imports = true
+follow_imports = "skip"

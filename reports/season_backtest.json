@@ -1,0 +1,749 @@
+{
+  "models": {
+    "adjusted": {
+      "winner_log_loss": 2.338,
+      "mean_winner_chance": 0.124,
+      "median_winner_rank": 3.0,
+      "winner_in_top3": 8,
+      "winner_in_top5": 11,
+      "favourite_won": 1,
+      "favourite_expected": 3.5,
+      "brier": 0.892,
+      "calibration": {
+        "win": [
+          {
+            "from": 0,
+            "to": 0.02,
+            "clubs": 336,
+            "expected": 0.9,
+            "happened": 1
+          },
+          {
+            "from": 0.02,
+            "to": 0.05,
+            "clubs": 63,
+            "expected": 2.1,
+            "happened": 2
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "clubs": 41,
+            "expected": 3.0,
+            "happened": 2
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "clubs": 30,
+            "expected": 4.7,
+            "happened": 8
+          },
+          {
+            "from": 0.2,
+            "to": 1,
+            "clubs": 18,
+            "expected": 4.2,
+            "happened": 2
+          }
+        ],
+        "qf": [
+          {
+            "from": 0,
+            "to": 0.1,
+            "clubs": 218,
+            "expected": 2.7,
+            "happened": 1
+          },
+          {
+            "from": 0.1,
+            "to": 0.25,
+            "clubs": 73,
+            "expected": 11.9,
+            "happened": 9
+          },
+          {
+            "from": 0.25,
+            "to": 0.5,
+            "clubs": 96,
+            "expected": 36.2,
+            "happened": 36
+          },
+          {
+            "from": 0.5,
+            "to": 0.75,
+            "clubs": 70,
+            "expected": 44.2,
+            "happened": 46
+          },
+          {
+            "from": 0.75,
+            "to": 1,
+            "clubs": 31,
+            "expected": 25.0,
+            "happened": 28
+          }
+        ]
+      },
+      "vs": {
+        "blind_guess": {
+          "diff": -1.143,
+          "ci95": [
+            -1.521,
+            -0.697
+          ]
+        },
+        "dixon_coles": {
+          "diff": -0.063,
+          "ci95": [
+            -0.191,
+            0.068
+          ]
+        },
+        "elo": {
+          "diff": -0.163,
+          "ci95": [
+            -0.376,
+            0.015
+          ]
+        }
+      }
+    },
+    "dixon_coles": {
+      "winner_log_loss": 2.401,
+      "mean_winner_chance": 0.113,
+      "median_winner_rank": 3.0,
+      "winner_in_top3": 8,
+      "winner_in_top5": 11,
+      "favourite_won": 0,
+      "favourite_expected": 3.4,
+      "brier": 0.905,
+      "calibration": {
+        "win": [
+          {
+            "from": 0,
+            "to": 0.02,
+            "clubs": 332,
+            "expected": 1.0,
+            "happened": 1
+          },
+          {
+            "from": 0.02,
+            "to": 0.05,
+            "clubs": 60,
+            "expected": 1.9,
+            "happened": 3
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "clubs": 47,
+            "expected": 3.4,
+            "happened": 2
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "clubs": 30,
+            "expected": 4.4,
+            "happened": 8
+          },
+          {
+            "from": 0.2,
+            "to": 1,
+            "clubs": 19,
+            "expected": 4.3,
+            "happened": 1
+          }
+        ],
+        "qf": [
+          {
+            "from": 0,
+            "to": 0.1,
+            "clubs": 213,
+            "expected": 2.6,
+            "happened": 1
+          },
+          {
+            "from": 0.1,
+            "to": 0.25,
+            "clubs": 76,
+            "expected": 12.6,
+            "happened": 9
+          },
+          {
+            "from": 0.25,
+            "to": 0.5,
+            "clubs": 95,
+            "expected": 35.6,
+            "happened": 33
+          },
+          {
+            "from": 0.5,
+            "to": 0.75,
+            "clubs": 78,
+            "expected": 48.6,
+            "happened": 54
+          },
+          {
+            "from": 0.75,
+            "to": 1,
+            "clubs": 26,
+            "expected": 20.6,
+            "happened": 23
+          }
+        ]
+      },
+      "vs": {
+        "blind_guess": {
+          "diff": -1.081,
+          "ci95": [
+            -1.433,
+            -0.672
+          ]
+        },
+        "adjusted": {
+          "diff": 0.063,
+          "ci95": [
+            -0.068,
+            0.191
+          ]
+        },
+        "elo": {
+          "diff": -0.1,
+          "ci95": [
+            -0.252,
+            0.05
+          ]
+        }
+      }
+    },
+    "elo": {
+      "winner_log_loss": 2.501,
+      "mean_winner_chance": 0.11,
+      "median_winner_rank": 3.0,
+      "winner_in_top3": 9,
+      "winner_in_top5": 9,
+      "favourite_won": 2,
+      "favourite_expected": 3.1,
+      "brier": 0.898,
+      "calibration": {
+        "win": [
+          {
+            "from": 0,
+            "to": 0.02,
+            "clubs": 319,
+            "expected": 0.8,
+            "happened": 2
+          },
+          {
+            "from": 0.02,
+            "to": 0.05,
+            "clubs": 63,
+            "expected": 2.0,
+            "happened": 2
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "clubs": 54,
+            "expected": 4.0,
+            "happened": 1
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "clubs": 42,
+            "expected": 5.8,
+            "happened": 9
+          },
+          {
+            "from": 0.2,
+            "to": 1,
+            "clubs": 10,
+            "expected": 2.3,
+            "happened": 1
+          }
+        ],
+        "qf": [
+          {
+            "from": 0,
+            "to": 0.1,
+            "clubs": 221,
+            "expected": 2.5,
+            "happened": 3
+          },
+          {
+            "from": 0.1,
+            "to": 0.25,
+            "clubs": 66,
+            "expected": 11.5,
+            "happened": 5
+          },
+          {
+            "from": 0.25,
+            "to": 0.5,
+            "clubs": 89,
+            "expected": 33.2,
+            "happened": 30
+          },
+          {
+            "from": 0.5,
+            "to": 0.75,
+            "clubs": 93,
+            "expected": 57.8,
+            "happened": 64
+          },
+          {
+            "from": 0.75,
+            "to": 1,
+            "clubs": 19,
+            "expected": 15.1,
+            "happened": 18
+          }
+        ]
+      },
+      "vs": {
+        "blind_guess": {
+          "diff": -0.98,
+          "ci95": [
+            -1.401,
+            -0.498
+          ]
+        },
+        "adjusted": {
+          "diff": 0.163,
+          "ci95": [
+            -0.015,
+            0.376
+          ]
+        },
+        "dixon_coles": {
+          "diff": 0.1,
+          "ci95": [
+            -0.05,
+            0.252
+          ]
+        }
+      }
+    },
+    "blind_guess": {
+      "winner_log_loss": 3.481
+    }
+  },
+  "unused_seasons": {
+    "seasons": [
+      "2011-12",
+      "2012-13",
+      "2013-14",
+      "2014-15",
+      "2015-16",
+      "2024-25",
+      "2025-26"
+    ],
+    "winner_log_loss": {
+      "adjusted": 2.399,
+      "dixon_coles": 2.357,
+      "elo": 2.428,
+      "blind_guess": 3.499
+    }
+  },
+  "by_season": [
+    {
+      "season": "2011-12",
+      "as_of": "2011-11-24",
+      "winner": "chelsea",
+      "adjusted": {
+        "chance": 0.0413,
+        "rank": 7,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2039,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.0425,
+        "rank": 7,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2006,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.0326,
+        "rank": 12,
+        "favourite": "real-madrid",
+        "favourite_chance": 0.1063,
+        "favourite_stage": "sf"
+      }
+    },
+    {
+      "season": "2012-13",
+      "as_of": "2012-11-22",
+      "winner": "bayern-munchen",
+      "adjusted": {
+        "chance": 0.1772,
+        "rank": 3,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2286,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.1716,
+        "rank": 3,
+        "favourite": "barcelona",
+        "favourite_chance": 0.213,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.125,
+        "rank": 3,
+        "favourite": "barcelona",
+        "favourite_chance": 0.1998,
+        "favourite_stage": "sf"
+      }
+    },
+    {
+      "season": "2013-14",
+      "as_of": "2013-11-28",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.1261,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.3378,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.1117,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2974,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.1529,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.297,
+        "favourite_stage": "sf"
+      }
+    },
+    {
+      "season": "2014-15",
+      "as_of": "2014-11-27",
+      "winner": "barcelona",
+      "adjusted": {
+        "chance": 0.183,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2452,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.1593,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2291,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.1301,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.218,
+        "favourite_stage": "sf"
+      }
+    },
+    {
+      "season": "2015-16",
+      "as_of": "2015-11-26",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.1356,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2868,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.1553,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2545,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.1678,
+        "rank": 3,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2624,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2016-17",
+      "as_of": "2016-11-24",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.1875,
+        "rank": 2,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2056,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.1486,
+        "rank": 3,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2049,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.2117,
+        "rank": 1,
+        "favourite": "real-madrid",
+        "favourite_chance": 0.2117,
+        "favourite_stage": "win"
+      }
+    },
+    {
+      "season": "2017-18",
+      "as_of": "2017-11-23",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.1348,
+        "rank": 4,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2033,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.1353,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2258,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.1718,
+        "rank": 2,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2291,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2018-19",
+      "as_of": "2018-11-29",
+      "winner": "liverpool",
+      "adjusted": {
+        "chance": 0.0132,
+        "rank": 11,
+        "favourite": "barcelona",
+        "favourite_chance": 0.191,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.0122,
+        "rank": 12,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2117,
+        "favourite_stage": "sf"
+      },
+      "elo": {
+        "chance": 0.0108,
+        "rank": 12,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2016,
+        "favourite_stage": "sf"
+      }
+    },
+    {
+      "season": "2019-20",
+      "as_of": "2019-11-28",
+      "winner": "bayern-munchen",
+      "adjusted": {
+        "chance": 0.2013,
+        "rank": 1,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2013,
+        "favourite_stage": "win"
+      },
+      "dixon_coles": {
+        "chance": 0.1736,
+        "rank": 2,
+        "favourite": "barcelona",
+        "favourite_chance": 0.2139,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.1125,
+        "rank": 6,
+        "favourite": "barcelona",
+        "favourite_chance": 0.1767,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2020-21",
+      "as_of": "2020-12-03",
+      "winner": "chelsea",
+      "adjusted": {
+        "chance": 0.064,
+        "rank": 6,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2179,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.037,
+        "rank": 9,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2366,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.0186,
+        "rank": 11,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2324,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2021-22",
+      "as_of": "2021-11-25",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.0651,
+        "rank": 5,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2228,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.0857,
+        "rank": 4,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.23,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.0682,
+        "rank": 6,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2268,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2022-23",
+      "as_of": "2022-10-27",
+      "winner": "manchester-city",
+      "adjusted": {
+        "chance": 0.2406,
+        "rank": 2,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2884,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.2304,
+        "rank": 2,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2491,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.1852,
+        "rank": 1,
+        "favourite": "manchester-city",
+        "favourite_chance": 0.1852,
+        "favourite_stage": "win"
+      }
+    },
+    {
+      "season": "2023-24",
+      "as_of": "2023-11-30",
+      "winner": "real-madrid",
+      "adjusted": {
+        "chance": 0.1717,
+        "rank": 3,
+        "favourite": "manchester-city",
+        "favourite_chance": 0.256,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.108,
+        "rank": 4,
+        "favourite": "manchester-city",
+        "favourite_chance": 0.275,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.1188,
+        "rank": 3,
+        "favourite": "manchester-city",
+        "favourite_chance": 0.2566,
+        "favourite_stage": "qf"
+      }
+    },
+    {
+      "season": "2024-25",
+      "as_of": "2024-12-12",
+      "winner": "psg",
+      "adjusted": {
+        "chance": 0.0212,
+        "rank": 11,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.1759,
+        "favourite_stage": "qf"
+      },
+      "dixon_coles": {
+        "chance": 0.036,
+        "rank": 9,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.1674,
+        "favourite_stage": "qf"
+      },
+      "elo": {
+        "chance": 0.0244,
+        "rank": 13,
+        "favourite": "liverpool",
+        "favourite_chance": 0.1455,
+        "favourite_stage": "r16"
+      }
+    },
+    {
+      "season": "2025-26",
+      "as_of": "2025-12-11",
+      "winner": "psg",
+      "adjusted": {
+        "chance": 0.105,
+        "rank": 4,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.2152,
+        "favourite_stage": "sf"
+      },
+      "dixon_coles": {
+        "chance": 0.094,
+        "rank": 5,
+        "favourite": "manchester-city",
+        "favourite_chance": 0.214,
+        "favourite_stage": "r16"
+      },
+      "elo": {
+        "chance": 0.1245,
+        "rank": 3,
+        "favourite": "bayern-munchen",
+        "favourite_chance": 0.1724,
+        "favourite_stage": "sf"
+      }
+    }
+  ],
+  "analog_check": {
+    "analogs": 0.1217,
+    "simulator": 0.1032,
+    "same_for_all": 0.1932,
+    "clubs": 398
+  }
+}

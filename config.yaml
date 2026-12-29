@@ -1,0 +1,28 @@
+# Every setting that affects results, in one place. Loaded by ucl_forecaster/experiment.py,
+# which rejects unknown keys, so a typo is an error and not a silently ignored setting.
+
+seasons:
+  validation:            # every choice is made here
+    ["2016-17", "2017-18", "2018-19", "2019-20", "2020-21", "2021-22", "2022-23", "2023-24"]
+  test: ["2024-25", "2025-26"]                   # only ever scored, never tuned on
+
+elo:                     # grid search on the validation seasons
+  k: 10.0
+  home_adv: 75.0
+
+dixon_coles:             # grid search on the validation seasons
+  half_life_days: 1460.0
+  sigma_team: 0.4
+  sigma_country: 0.2
+  domestic_weight: 1.0
+
+adjustment:              # on top of Dixon-Coles, chosen on the validation seasons (DECISIONS.md)
+  features: [value, depth, experience, form]
+  prior_sd: 0.1
+
+simulation:
+  season: "2026-27"
+  n: 20000               # simulated seasons, each with its own draw of the model's parameters
+  seed: 0
+  browser_draws: 200     # parameter sets exported for the what-if simulator
+  range_draws: 200       # plausible sets of ratings behind the range of each title chance

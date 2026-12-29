@@ -1,0 +1,71 @@
+# Every morning: new results and squads -> validate -> refit -> simulate -> save the dated forecast
+# -> commit -> publish the report. Runs hours before the first kick-off (17:45 UTC).
+name: Update forecasts
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # 05:23 UTC
+  workflow_dispatch:
+
+concurrency: # never two updates at once
+  group: update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: make install
+      - uses: actions/cache@v5   # past seasons and the Transfermarkt tables, which don't change
+        with:
+          path: |
+            data/cache/transfermarkt
+            data/cache/evidence-*.csv
+          key: past-${{ hashFiles('config.yaml', 'src/ucl_forecaster/**/*.py') }}
+
+      - name: Check that the API key is set
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: |
+          if [ -z "$FOOTBALL_DATA_API_KEY" ]; then
+            echo "::error::Add the FOOTBALL_DATA_API_KEY secret under Settings > Secrets and variables > Actions"
+            exit 1
+          fi
+
+      # Validation is part of `make data`. If it fails, the job stops here and yesterday's
+      # forecasts stay online.
+      - run: make update
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+
+      - name: Commit the new outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/simulation.json reports/title_history.csv site/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Update forecasts $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

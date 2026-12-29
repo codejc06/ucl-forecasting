@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Walkthrough: one match, step by step",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/walkthrough.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Forecast this season",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ucl_forecaster.simulation",
+      "args": [],
+      "console": "integratedTerminal"
+    }
+  ]
+}

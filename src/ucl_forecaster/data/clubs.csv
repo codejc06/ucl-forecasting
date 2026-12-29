@@ -1,0 +1,304 @@
+team_id,transfermarkt_id,transfermarkt_name
+academica-coimbra,2990,Académica Coimbra
+academico-viseu,7788,Académico Viseu FC
+acf-fiorentina,430,ACF Fiorentina
+ado-den-haag,1268,ADO Den Haag
+aek-athens,2441,Athlitiki Enosi Konstantinoupoleos
+aj-auxerre,290,AJ Auxerre
+ajaccio,1147,AC Ajaccio
+ajax,610,Ajax Amsterdam
+alaves,1108,Deportivo Alavés
+almere-city,723,Almere City FC
+almeria,3302,UD Almería
+alverca,2521,FC Alverca
+amiens,1416,Amiens SC
+angers-sco,1420,Angers SCO
+apoel,2784,APOEL Nicosia
+arminia-bielefeld,10,Arminia Bielefeld
+arouca,8024,FC Arouca
+arsenal,11,Arsenal FC
+astana,22220,FC Astana
+aston-villa,405,Aston Villa
+atalanta,800,Atalanta BC
+athletic-bilbao,621,Athletic Bilbao
+atletico-madrid,13,Atlético de Madrid
+augsburg,167,FC Augsburg
+austria-wien,14,Austria Vienna
+aves,3336,Desportivo Aves (- 2020)
+avs,110302,Avs Futebol
+az,1090,AZ Alkmaar
+barcelona,131,FC Barcelona
+basel,26,FC Basel 1893
+bastia,595,SC Bastia
+bate-borisov,713,BATE Borisov
+bayer-leverkusen,15,Bayer 04 Leverkusen
+bayern-munchen,27,Bayern Munich
+beira-mar,1436,SC Beira-Mar
+belenenses,68608,CF Os Belenenses
+belenenses-sad,2457,B SAD
+benevento-calcio,4171,Benevento Calcio
+benfica,294,SL Benfica
+besiktas,114,Beşiktaş Jimnastik Kulübü
+boavista,2503,Boavista FC
+bodo-glimt,501,Fotballklubben Bodø/Glimt
+bologna,1025,Bologna Football Club 1909
+borussia-dortmund,16,Borussia Dortmund
+bournemouth,989,AFC Bournemouth
+braga,1075,SC Braga
+brentford,1148,Brentford FC
+brescia-calcio,19,Brescia Calcio
+brest,3911,Stade Brestois 29
+brighton-hove-albion,1237,Brighton & Hove Albion
+brugge,2282,Club Brugge KV
+bsc-young-boys,452,BSC Young Boys
+burnley,1132,Burnley FC
+ca-osasuna,331,CA Osasuna
+cadiz,2687,Cádiz CF
+caen,1162,SM Caen
+cagliari-calcio,1390,Cagliari Calcio
+cambuur,133,SC Cambuur Leeuwarden
+cardiff-city,603,Cardiff City
+carpi,4102,AC Carpi
+casa-pia,3268,Casa Pia AC
+catania,1627,Catania FC
+celtic,371,Celtic FC
+cesena,1429,Cesena FC
+cfr-cluj,7769,CFR Cluj
+chelsea,631,Chelsea FC
+chievo,862,Chievo Verona
+clermont-foot,3524,Clermont Foot 63
+como,1047,Como 1907
+cordoba,993,Córdoba CF
+coventry-city,990,Coventry City
+cremonese,2239,US Cremonese
+crotone,4083,FC Crotone
+crvena-zvezda,159,Red Star Belgrade
+crystal-palace,873,Crystal Palace
+cs-maritimo,1301,CS Marítimo
+cska-moskva,2410,PFK CSKA Moskva
+darmstadt,105,SV Darmstadt 98
+de-graafschap,642,De Graafschap Doetinchem
+dijon-fco,2969,Dijon FCO
+dinamo-zagreb,419,GNK Dinamo Zagreb
+dordrecht,1455,FC Dordrecht
+dynamo-kyiv,338,Dynamo Kyiv
+eintracht-braunschweig,23,Eintracht Braunschweig
+eintracht-frankfurt,24,Eintracht Frankfurt
+elche,1531,Elche CF
+elversberg,64,SV 07 Elversberg
+emmen,1283,FC Emmen
+empoli,749,FC Empoli
+espanyol-barcelona,714,RCD Espanyol Barcelona
+estac-troyes,1095,ESTAC Troyes
+estrela-amadora,2431,CF Estrela Amadora
+everton,29,Everton FC
+evian,14171,Thonon Évian Grand Genève FC
+excelsior,798,Excelsior Rotterdam
+famalicao,3329,FC Famalicão
+farense,4294,SC Farense
+feirense,3349,CD Feirense
+fenerbahce,36,Fenerbahce
+ferencvarosi-tc,279,Ferencvárosi TC
+feyenoord,234,Feyenoord Rotterdam
+fortuna-dusseldorf,38,Fortuna Düsseldorf
+fortuna-sittard,385,Fortuna Sittardia Combinatie
+freiburg,60,SC Freiburg
+frosinone-calcio,8970,Frosinone Calcio
+fsv-mainz,39,1.FSV Mainz 05
+fulham,931,Fulham FC
+galatasaray,141,Galatasaray
+gazelec-ajaccio,3558,GFC Ajaccio
+gd-chaves,3325,GD Chaves
+gd-estoril-praia,1465,GD Estoril Praia
+genoa-cfc,252,Genoa CFC
+getafe,3709,Getafe CF
+gil-vicente,2424,Gil Vicente FC
+girona,12321,Girona FC
+girondins-bordeaux,40,FC Girondins Bordeaux
+go-ahead-eagles,1435,Go Ahead Eagles
+granada,16795,Granada CF
+groningen,202,FC Groningen
+guingamp,855,EA Guingamp
+hamburger,41,Hamburger SV
+hannover-96,42,Hannover 96
+havre,738,Le Havre AC
+heerenveen,306,SC Heerenveen
+heidenheim,2036,1. Fußballclub Heidenheim 1846
+hellas-verona,276,Hellas Verona
+heracles-almelo,1304,Heracles Almelo
+hertha-bsc,44,Hertha BSC
+hoffenheim,533,TSG 1899 Hoffenheim
+holstein-kiel,269,Holstein Kiel
+huddersfield-town,1110,Huddersfield Town
+hull-city,3008,Hull City
+ingolstadt,4795,FC Ingolstadt 04
+inter,46,Inter Milan
+ipswich-town,677,Ipswich Town
+istanbul-basaksehir,6890,Basaksehir FK
+juventus,506,Juventus FC
+kaa-gent,157,KAA Gent
+kairat,10482,Kairat Almaty
+kobenhavn,190,FC Copenhagen
+koln,3,1.FC Köln
+krasnodar,16704,FK Krasnodar
+krc-genk,1184,KRC Genk
+las-palmas,472,UD Las Palmas
+lask-linz,413,LASK
+lazio,398,Società Sportiva Lazio S.p.A.
+lecce,1005,US Lecce
+leeds-united,399,Leeds United
+leganes,1244,CD Leganés
+legia-warszawa,255,Legia Warszawa
+leicester-city,1003,Leicester City
+lens,826,RC Lens
+levante,3368,Levante UD
+lille-osc,1082,LOSC Lille
+liverpool,31,Liverpool FC
+livorno,1210,US Livorno 1915
+lokomotiv-moskva,932,"Футбольный клуб ""Локомотив"" Москва"
+lorient,1158,FC Lorient
+ludogorets,31614,Ludogorets Razgrad
+luton-town,1031,Luton Town
+lyon,1041,Olympique Lyon
+maccabi-haifa,1064,Maccabi Haifa
+maccabi-tel-aviv,119,Maccabi Tel Aviv
+malaga,1084,Málaga CF
+mallorca,237,RCD Mallorca
+malmo-ff,496,Malmö Fotbollförening
+manchester-city,281,Manchester City
+manchester-united,985,Manchester United
+mans,,
+maribor,790,NK Maribor
+marseille,244,Olympique Marseille
+metz,347,FC Metz
+middlesbrough,641,Middlesbrough FC
+midtjylland,865,FC Midtjylland
+milan,5,AC Milan
+monaco,162,AS Monaco
+monchengladbach,18,Borussia Mönchengladbach
+montpellier-hsc,969,Montpellier HSC
+monza,2919,AC Monza
+moreirense,979,Moreirense FC
+nac-breda,132,NAC Breda
+nacional,982,CD Nacional
+nancy,1159,AS Nancy-Lorraine
+nantes,995,FC Nantes
+napoli,6195,SSC Napoli
+nec,467,NEC Nijmegen
+newcastle-united,762,Newcastle United
+nimes-olympique,1160,Nîmes Olympique
+nordsjaelland,2778,FC Nordsjaelland
+norwich-city,1123,Norwich City
+nottingham-forest,703,Nottingham Forest
+nurnberg,4,1.FC Nuremberg
+ogc-nice,417,OGC Nice
+olhanense,4750,SC Olhanense
+olympiakos,683,Olympiakos Syndesmos Filathlon Peiraios
+otelul-galati,4959,SC Otelul Galati
+pacos-ferreira,2995,FC Paços de Ferreira
+paderborn,127,SC Paderborn 07
+pafos,45457,Pafos FC
+palermo,458,Palermo FC
+paris-fc,10004,Paris FC
+parma-calcio,130,Parma Calcio 1913
+pec-zwolle,1269,PEC Zwolle
+penafiel,3327,FC Penafiel
+pescara,2921,Delfino Pescara 1936
+pisa,4172,Pisa Sporting Club
+portimonense,7378,Portimonense SC
+porto,720,FC Porto
+psg,583,Paris Saint-Germain
+psv,383,PSV Eindhoven
+qarabag,10625,Qarabağ FK
+queens-park-rangers,1039,Queens Park Rangers
+rangers,124,Rangers FC
+rayo-vallecano-madrid,367,Rayo Vallecano
+rb-leipzig,23826,RB Leipzig
+rc-celta-vigo,940,Celta de Vigo
+rc-deportivo-coruna,897,Deportivo de La Coruña
+rc-strasbourg-alsace,667,RC Strasbourg Alsace
+reading,1032,Reading FC
+real-betis-balompie,150,Real Betis Balompié
+real-madrid,418,Real Madrid
+real-oviedo,2497,Real Oviedo
+real-racing-santander,630,Racing Santander
+real-sociedad,681,Real Sociedad
+real-valladolid,366,Real Valladolid CF
+real-zaragoza,142,Real Zaragoza
+rio-ave,2425,Rio Ave FC
+rkc-waalwijk,235,RKC Waalwijk
+roda-jc,192,Roda JC Kerkrade
+roma,12,Associazione Sportiva Roma
+rostov,1083,FK Rostov
+royal-antwerp,1096,Royal Antwerp FC
+rsc-anderlecht,58,RSC Anderlecht
+sabah,63993,Sabah FK
+saint-etienne,618,AS Saint-Étienne
+salernitana,380,US Salernitana 1919
+salzburg,409,Fußballclub Red Bull Salzburg
+sampdoria,1038,UC Sampdoria
+santa-clara,2423,CD Santa Clara
+sassuolo-calcio,6574,US Sassuolo
+schalke,33,FC Schalke 04
+sd-eibar,1533,SD Eibar
+sd-huesca,5358,SD Huesca
+sevilla,368,Sevilla FC
+shakhtar-donetsk,660,FC Shakhtar Donetsk
+sheffield-united,350,Sheffield United
+sheriff,2481,FC Sheriff Tiraspol
+siena,1387,Siena FC
+slavia-praha,62,SK Slavia Prague
+slovan-bratislava,540,Slovan Bratislava
+sochaux,750,FC Sochaux-Montbéliard
+southampton,180,Southampton FC
+spal-ferrara,2722,SPAL
+sparta-praha,197,AC Sparta Prague
+sparta-rotterdam,468,Sparta Rotterdam
+spartak-moskva,232,FK Spartak Moskva
+spezia-calcio,3522,Spezia Calcio
+sporting-cp,336,Sporting CP
+sporting-gijon,2448,Sporting Gijón
+spvgg-greuther-furth,65,SpVgg Greuther Fürth
+st-pauli,35,FC St. Pauli
+stade-reims,1421,Stade Reims
+stade-rennais,273,Stade Rennais FC
+steaua-fcsb,301,FCSB
+stoke-city,512,Stoke City
+sturm-graz,122,Sportklub Puntigamer Sturm Graz
+sunderland,289,Sunderland AFC
+swansea-city,2288,Swansea City
+telstar,1434,SC Telstar
+tondela,7179,CD Tondela
+torino,416,Torino FC
+tottenham-hotspur,148,Tottenham Hotspur
+toulouse,415,FC Toulouse
+trabzonspor,449,Trabzonspor
+twente,317,FC Twente Enschede
+udinese-calcio,410,Udinese Calcio
+uniao-madeira,976,CF União Madeira (-2021)
+union-berlin,89,1.FC Union Berlin
+union-sg,3948,Union Saint-Gilloise
+utrecht,200,FC Utrecht
+valencia,1049,Valencia CF
+valenciennes,1423,Valenciennes FC
+venezia,607,Venezia FC
+vfb-stuttgart,79,VfB Stuttgart
+vfl-bochum,80,VfL Bochum
+vfl-wolfsburg,82,VfL Wolfsburg
+viking,239,Viking Fotballklubb
+viktoria-plzen,941,FC Viktoria Plzen
+villarreal,1050,Villarreal CF
+vitesse,499,Vitesse Arnhem
+vitoria-guimaraes,2420,Vitória Guimarães SC
+vitoria-setubal,1085,Vitória Setúbal FC
+vizela,6912,FC Vizela
+volendam,724,FC Volendam
+vvv-venlo,1426,VVV-Venlo
+watford,1010,Watford FC
+werder-bremen,86,SV Werder Bremen
+west-bromwich-albion,984,West Bromwich Albion
+west-ham-united,379,West Ham United
+wigan-athletic,1071,Wigan Athletic
+willem-ii-tilburg,403,Willem II Tilburg
+wolverhampton-wanderers,543,Wolverhampton Wanderers
+zenit,964,AO FK Zenit Sankt-Peterburg
