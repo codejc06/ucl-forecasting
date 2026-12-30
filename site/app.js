@@ -143,7 +143,7 @@
       const box = el("div");
       figure.append(caption, box);
       $("odds-time").append(figure);
-      chart(box, 180, (svg, w, h) => {
+      chart(box, (w) => Math.min(300, Math.max(180, w * 0.42)), (svg, w, h) => {
         const x = d3.scaleTime(d3.extent(history, at), [40, w - 8]);
         const y = d3.scaleLinear([0, max], [h - 28, 8]).nice();
         y.ticks(3).forEach((v) => {

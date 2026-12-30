@@ -117,25 +117,32 @@
   <p class="abstract"><b>Abstract.</b> This is a study project in probabilistic forecasting. It asks how well the winner of a knockout tournament can be predicted from public data, and how honestly the uncertainty can be stated. Scores are modelled with a Dixon-Coles model that shrinks clubs toward their country, adjusted by a Poisson regression on form and squad features. Parameter uncertainty is carried through a Monte Carlo simulation of the tournament. Every model is scored on matches it had not seen, against simpler baselines, and results that went against the model are reported too.</p>
 
   <h3>1. Data</h3>
+  <div class="part">
   <p id="m-data"></p>
   <p>Club names from different sources are resolved to one identifier. Goals are those scored in 90 minutes, because extra time and shootouts follow a different scoring process. Every match passes schema checks before a model sees it, and a failed check stops the run.</p>
+  </div>
 
   <h3>2. Match model</h3>
+  <div class="part">
   <p>For a match in competition type <math><mi>c</mi></math> (Champions League or domestic) between home club <math><mi>i</mi></math> and away club <math><mi>j</mi></math>, home goals <math><mi>X</mi></math> and away goals <math><mi>Y</mi></math> are modelled as</p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><mi>X</mi><mo>∼</mo><mtext>Poisson</mtext><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo><mo>,</mo><mspace width="1em"/><mi>log</mi><mspace width="0.17em"/><mi>λ</mi><mo>=</mo><msub><mi>α</mi><mrow><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>γ</mi><mrow><mi>c</mi></mrow></msub><mi>h</mi><mo>+</mo><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub><mo>−</mo><msub><mi>d</mi><mrow><mi>j</mi></mrow></msub></mrow></math><math display="block"><mrow><mi>Y</mi><mo>∼</mo><mtext>Poisson</mtext><mo stretchy="false">(</mo><mi>μ</mi><mo stretchy="false">)</mo><mo>,</mo><mspace width="1em"/><mi>log</mi><mspace width="0.17em"/><mi>μ</mi><mo>=</mo><msub><mi>α</mi><mrow><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>a</mi><mrow><mi>j</mi></mrow></msub><mo>−</mo><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub></mrow></math></div><span>(1)</span></div>
-  <p>where <math><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub></math> is attack, <math><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub></math> is defence, <math><msub><mi>α</mi><mrow><mi>c</mi></mrow></msub></math> is the scoring level, <math><msub><mi>γ</mi><mrow><mi>c</mi></mrow></msub></math> is home advantage, and <math><mi>h</mi></math> is 0 at a neutral venue and 1 otherwise. Independent Poisson counts misjudge low scores, so Dixon and Coles (1997) reweight four of them with a single parameter <math><mi>ρ</mi></math>:</p>
+  <p>where <math><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub></math> is attack, <math><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub></math> is defence, <math><msub><mi>α</mi><mrow><mi>c</mi></mrow></msub></math> is the scoring level, <math><msub><mi>γ</mi><mrow><mi>c</mi></mrow></msub></math> is home advantage, and <math><mi>h</mi></math> is 0 at a neutral venue and 1 otherwise. Independent Poisson counts misjudge low scores, so Dixon and Coles (1997) reweight four of them with a single <span style="white-space:nowrap">parameter <math><mi>ρ</mi></math>:</span></p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>,</mo><mi>Y</mi><mo>=</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>τ</mi><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo><mfrac><mrow><msup><mi>λ</mi><mrow><mi>x</mi></mrow></msup><msup><mi>e</mi><mrow><mo>−</mo><mi>λ</mi></mrow></msup></mrow><mrow><mi>x</mi><mo>!</mo></mrow></mfrac><mfrac><mrow><msup><mi>μ</mi><mrow><mi>y</mi></mrow></msup><msup><mi>e</mi><mrow><mo>−</mo><mi>μ</mi></mrow></msup></mrow><mrow><mi>y</mi><mo>!</mo></mrow></mfrac></mrow></math><math display="block"><mrow><mi>τ</mi><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mrow><mo>{</mo><mtable columnalign="left left"><mtr><mtd><mn>1</mn><mo>−</mo><mi>λ</mi><mi>μ</mi><mi>ρ</mi></mtd><mtd><mtext>0–0</mtext></mtd></mtr><mtr><mtd><mn>1</mn><mo>+</mo><mi>λ</mi><mi>ρ</mi></mtd><mtd><mtext>0–1</mtext></mtd></mtr><mtr><mtd><mn>1</mn><mo>+</mo><mi>μ</mi><mi>ρ</mi></mtd><mtd><mtext>1–0</mtext></mtd></mtr><mtr><mtd><mn>1</mn><mo>−</mo><mi>ρ</mi></mtd><mtd><mtext>1–1</mtext></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mtext>any other score</mtext></mtd></mtr></mtable></mrow></mrow></math></div><span>(2)</span></div>
   <p>Many clubs play few European matches, so their ratings would be noisy on their own. Attack is therefore split into a level for the country <math><mi>k</mi><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></math> and a deviation for the club, each with a normal prior. Defence is treated the same way.</p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub><mo>=</mo><msub><mi>A</mi><mrow><mi>k</mi><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></mrow></msub><mo>+</mo><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub></mrow></math><math display="block"><mrow><msub><mi>A</mi><mrow><mi>k</mi></mrow></msub><mo>∼</mo><mi mathvariant="script">N</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><msubsup><mi>σ</mi><mtext>country</mtext><mn>2</mn></msubsup><mo stretchy="false">)</mo></mrow></math><math display="block"><mrow><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub><mo>∼</mo><mi mathvariant="script">N</mi><mo stretchy="false">(</mo><mn>0</mn><mo>,</mo><msubsup><mi>σ</mi><mtext>team</mtext><mn>2</mn></msubsup><mo stretchy="false">)</mo></mrow></math></div><span>(3)</span></div>
   <p>This is partial pooling. A club with little evidence stays near its country’s level, and a club with many matches moves away from it. Domestic matches separate clubs within a country, and European matches show how countries compare.</p>
+  </div>
 
   <h3>3. Estimation</h3>
+  <div class="part">
   <p>All parameters <math><mi>θ</mi></math> are estimated together by maximising the weighted log posterior:</p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><mover><mi>θ</mi><mo>^</mo></mover><mo>=</mo><munder><mrow><mi>arg</mi><mspace width="0.17em"/><mi>max</mi></mrow><mi>θ</mi></munder><mo>{</mo><munder><mo>∑</mo><mrow><mi>n</mi></mrow></munder><msub><mi>w</mi><mrow><mi>n</mi></mrow></msub><mspace width="0.17em"/><mi>log</mi><mspace width="0.17em"/><mi>P</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo>∣</mo><mi>θ</mi><mo stretchy="false">)</mo><mo>+</mo><mi>log</mi><mspace width="0.17em"/><mi>p</mi><mo stretchy="false">(</mo><mi>θ</mi><mo stretchy="false">)</mo><mo>}</mo><mo>,</mo><mspace width="1em"/><msub><mi>w</mi><mrow><mi>n</mi></mrow></msub><mo>=</mo><msup><mn>2</mn><mrow><mo>−</mo><msub><mi>t</mi><mrow><mi>n</mi></mrow></msub><mo>/</mo><mi>T</mi></mrow></msup></mrow></math></div><span>(4)</span></div>
   <p>Here <math><msub><mi>t</mi><mrow><mi>n</mi></mrow></msub></math> is the age of match <math><mi>n</mi></math> in days and <math><mi>T</mi></math> is the half-life. The optimiser is L-BFGS-B with an analytic gradient. The model is refitted from the full history before every forecast day.</p>
   <div class="scroll"><table id="m-settings"></table></div>
+  </div>
 
   <h3>4. Form and squad adjustment</h3>
+  <div class="part">
   <p>Ratings average over years, so they react slowly. Form measures how far a club’s recent goal differences <math><msub><mi>g</mi><mrow><mi>i</mi><mi>r</mi></mrow></msub></math> beat what the ratings expected, over its last ten matches within 120 days, newest first. The expected value uses the current ratings, which already contain those matches, so the measure is slightly cautious:</p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>10</mn></mrow></munderover><msup><mn>2</mn><mrow><mo>−</mo><mo stretchy="false">(</mo><mi>r</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>/</mo><mn>5</mn></mrow></msup><mo stretchy="false">[</mo><msub><mi>g</mi><mrow><mi>i</mi><mi>r</mi></mrow></msub><mo>−</mo><mi>E</mi><mo stretchy="false">(</mo><msub><mi>g</mi><mrow><mi>i</mi><mi>r</mi></mrow></msub><mo stretchy="false">)</mo><mo stretchy="false">]</mo></mrow><mrow><munderover><mo>∑</mo><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>10</mn></mrow></munderover><msup><mn>2</mn><mrow><mo>−</mo><mo stretchy="false">(</mo><mi>r</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>/</mo><mn>5</mn></mrow></msup></mrow></mfrac></mrow></math></div><span>(5)</span></div>
   <p>With fewer than ten matches the missing terms count as zero, which pulls the value toward “as good as its rating”. Form and three squad features then adjust the expected goals of Champions League matches:</p>
@@ -143,26 +150,34 @@
   <p>The gaps between the two clubs are scaled by their standard deviation in past matches. The weights <math><msub><mi>β</mi><mrow><mi>k</mi></mrow></msub></math> come from a Poisson regression, solved by Newton’s method, that takes the Dixon-Coles rates as given. Those rates were computed before each match was played, so the regression learns only what the features add to a real forecast. A missing value counts as no gap.</p>
   <div class="scroll"><table id="m-weights"></table></div>
   <p class="note">Multiplier: change in a club’s expected goals when its gap is one standard deviation. Value and depth have a correlation of 0.95, so their separate signs should not be interpreted. Only their joint effect is meaningful.</p>
+  </div>
 
   <h3>5. Tournament simulation</h3>
+  <div class="part">
   <p id="m-sim"></p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><msup><mi>θ</mi><mrow><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo></mrow></msup><mo>∼</mo><mi mathvariant="script">N</mi><mo stretchy="false">(</mo><mover><mi>θ</mi><mo>^</mo></mover><mo>,</mo><msup><mi>H</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="false">)</mo></mrow></math><math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>i</mi><mspace width="0.3em"/><mtext>wins</mtext><mo stretchy="false">)</mo><mo>≈</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>S</mi></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>s</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>S</mi></mrow></munderover><mn>1</mn><mo stretchy="false">[</mo><mi>i</mi><mspace width="0.3em"/><mtext>wins season</mtext><mspace width="0.3em"/><mi>s</mi><mo stretchy="false">]</mo></mrow></math></div><span>(7)</span></div>
   <p>The covariance is a Laplace approximation: <math><mi>H</mi></math> is the Hessian of the negative log posterior at its peak. The feature weights are drawn in the same way. Each season first draws one set of parameters and then plays every remaining match with it, so a club that is overrated in one draw is overrated all season. The rules follow the 36-club format: nine tie-breakers, the seeded bracket, two-legged ties, extra time at one third of the 90-minute rate, and shootouts at 50/50.</p>
   <p id="m-range"></p>
+  </div>
 
   <h3>6. Evaluation</h3>
+  <div class="part">
   <p><b>Design.</b> The backtest is walk-forward (Tashman, 2000). Before each match day the models are refitted on earlier matches only, and then forecast that day. Automated tests replace all later results with absurd scores and fail if any earlier forecast changes.</p>
   <p id="m-split"></p>
   <p><b>Scores.</b> The main score is log loss, a strictly proper scoring rule: a forecaster can only do best on average by stating what they really believe (Gneiting and Raftery, 2007). For <math><mi>M</mi></math> matches with outcomes <math><msub><mi>o</mi><mrow><mi>m</mi></mrow></msub></math>,</p>
     <div class="eq"><div class="scroll"><math display="block"><mrow><mtext>log loss</mtext><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>M</mi></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>M</mi></mrow></munderover><mi>log</mi><mspace width="0.17em"/><msub><mi>p</mi><mrow><mi>m</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>o</mi><mrow><mi>m</mi></mrow></msub><mo stretchy="false">)</mo></mrow></math></div><span>(8)</span></div>
   <p>The Brier score, ranked probability score (RPS), accuracy and calibration error are reported beside it. Differences between models come with a 95% interval from a paired bootstrap over matches.</p>
   <p><b>Baselines.</b> Elo with an ordered logit for draws, following the use of Elo in Hvattum and Arntzen (2010), and Dixon-Coles without the adjustment.</p>
+  </div>
 
   <h3>7. Results on the test seasons</h3>
+  <div class="part">
   <div class="scroll"><table id="m-results"></table></div>
   <p id="m-reading"></p>
+  </div>
 
   <h3>8. Threats to validity</h3>
+  <div class="part">
   <ul>
     <li><b>Few winners.</b> Title forecasts can be checked on only 15 seasons, so they cannot rank good models.</li>
     <li><b>Many comparisons.</b> About sixteen model variants were compared on the choosing seasons, which makes the winner’s interval there too optimistic.</li>
@@ -171,8 +186,10 @@
     <li><b>Dependent matches.</b> The bootstrap treats matches as independent. Matches of one club or one evening are related, so the true intervals are somewhat wider.</li>
     <li><b>Approximate uncertainty.</b> The Laplace approximation assumes a normal posterior, and the regression treats the Dixon-Coles rates as exact.</li>
   </ul>
+  </div>
 
   <h3>9. Skills this project practises</h3>
+  <div class="part one">
   <div class="scroll"><table class="words">
     <thead><tr><th>Area</th><th>What was done</th><th>Where in the code</th></tr></thead>
     <tbody>
@@ -186,8 +203,10 @@
       <tr><td>Communication</td><td>Interactive report whose results are read from the model’s output files</td><td><code>export.py</code>, <code>site/</code></td></tr>
     </tbody>
   </table></div>
+  </div>
 
   <h3>References</h3>
+  <div class="part">
   <ol class="refs">
     <li>Dixon, M. J. and Coles, S. G. (1997). <a href="https://eprints.lancs.ac.uk/id/eprint/19492">Modelling association football scores and inefficiencies in the football betting market</a>. <i>Applied Statistics</i>, 46(2), 265–280.</li>
     <li>Gneiting, T. and Raftery, A. E. (2007). <a href="https://doi.org/10.1198/016214506000001437">Strictly proper scoring rules, prediction, and estimation</a>. <i>Journal of the American Statistical Association</i>, 102(477), 359–378.</li>
@@ -195,9 +214,10 @@
     <li>Maher, M. J. (1982). <a href="https://ideas.repec.org/a/bla/stanee/v36y1982i3p109-118.html">Modelling association football scores</a>. <i>Statistica Neerlandica</i>, 36(3), 109–118. The Poisson attack and defence model that Dixon and Coles extended.</li>
     <li>Tashman, L. J. (2000). <a href="https://ideas.repec.org/a/eee/intfor/v16y2000i4p437-450.html">Out-of-sample tests of forecasting accuracy: an analysis and review</a>. <i>International Journal of Forecasting</i>, 16(4), 437–450.</li>
   </ol>
+  </div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p>Data: openfootball (public domain), football-data.org, and transfermarkt-datasets. Not affiliated with UEFA. Not betting advice.</p></div></footer>
+<footer class="band"><div class="wrap"><p>Data: openfootball (public domain), football-data.org, and transfermarkt-datasets.</p></div></footer>
 <div id="tip" role="tooltip" hidden></div>
 <script src="vendor/d3.min.js"></script>
 <script src="sim.js"></script>
